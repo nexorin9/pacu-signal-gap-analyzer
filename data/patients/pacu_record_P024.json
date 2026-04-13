@@ -1,0 +1,116 @@
+{
+  "patient_id": "P024",
+  "pacu_admission_time": "2026-04-13T04:40:37.148Z",
+  "scenario": "moderate",
+  "admission_assessment": {
+    "pain_score": 3,
+    "critical_values": {
+      "heart_rate": 68,
+      "systolic_bp": 102,
+      "diastolic_bp": 93,
+      "spo2": 94.2,
+      "resp_rate": 12,
+      "temp": 37,
+      "etco2": null
+    },
+    "consciousness": "清醒",
+    "airway": {
+      "type": "面罩",
+      "position": "右偏",
+      "secretion": "大量",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "苍白",
+      "temperature": "发热",
+      "integrity": "完整",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "右上肢",
+        "类型": "留置针",
+        "通畅度": "通畅",
+        "液体": "乳酸钠林格"
+      },
+      {
+        "位置": "左下肢",
+        "类型": "留置针",
+        "通畅度": "欠通畅",
+        "液体": "生理盐水"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位1",
+        "通畅度": "通畅",
+        "引流量": 126
+      },
+      {
+        "类型": "盆腔引流",
+        "位置": "部位1",
+        "通畅度": "欠通畅",
+        "引流量": 76
+      },
+      {
+        "类型": "切口引流",
+        "位置": "部位1",
+        "通畅度": "阻塞",
+        "引流量": 133
+      },
+      {
+        "类型": "导尿",
+        "位置": "部位1",
+        "通畅度": "通畅",
+        "引流量": 73
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运过程中发现监护信号中断约5分钟，已记录",
+    "患者入室时SpO2偏低，已给予面罩吸氧"
+  ],
+  "complications": [
+    "术后恶心呕吐风险",
+    "低氧血症"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:15:37.148Z",
+    "to_pacu_time": "2026-04-13T04:40:37.148Z",
+    "transport_duration_minutes": 25,
+    "transport_personnel": "护士C+护工D",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运过程中监护信号曾短暂中断"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.85,
+    "manual_record_count": 3,
+    "missing_intervals": [
+      {
+        "start": 10,
+        "end": 10.7
+      },
+      {
+        "start": 20,
+        "end": 21
+      }
+    ],
+    "quality_issues": [
+      "信号有中断",
+      "部分数值异常"
+    ]
+  }
+}

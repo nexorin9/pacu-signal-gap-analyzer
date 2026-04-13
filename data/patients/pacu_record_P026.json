@@ -1,0 +1,85 @@
+{
+  "patient_id": "P026",
+  "pacu_admission_time": "2026-04-13T04:40:37.167Z",
+  "scenario": "moderate",
+  "admission_assessment": {
+    "pain_score": 3,
+    "critical_values": {
+      "heart_rate": 77,
+      "systolic_bp": 135,
+      "diastolic_bp": 80,
+      "spo2": 97.1,
+      "resp_rate": 18,
+      "temp": 36.1,
+      "etco2": null
+    },
+    "consciousness": "深昏迷",
+    "airway": {
+      "type": "鼻导管",
+      "position": "居中",
+      "secretion": "中等",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "发绀",
+      "temperature": "发热",
+      "integrity": "压疮",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "左上肢",
+        "类型": "中心静脉",
+        "通畅度": "阻塞",
+        "液体": "生理盐水"
+      }
+    ],
+    "drains": []
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运过程中发现监护信号中断约5分钟，已记录",
+    "患者入室时SpO2偏低，已给予面罩吸氧"
+  ],
+  "complications": [
+    "术后恶心呕吐风险",
+    "低氧血症"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:28:37.167Z",
+    "to_pacu_time": "2026-04-13T04:40:37.167Z",
+    "transport_duration_minutes": 12,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运过程中监护信号曾短暂中断"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.85,
+    "manual_record_count": 5,
+    "missing_intervals": [
+      {
+        "start": 10,
+        "end": 10.7
+      },
+      {
+        "start": 20,
+        "end": 21
+      }
+    ],
+    "quality_issues": [
+      "信号有中断",
+      "部分数值异常"
+    ]
+  }
+}

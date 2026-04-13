@@ -1,0 +1,87 @@
+{
+  "patient_id": "P011",
+  "pacu_admission_time": "2026-04-13T04:40:37.020Z",
+  "scenario": "normal",
+  "admission_assessment": {
+    "pain_score": 5,
+    "critical_values": {
+      "heart_rate": 70,
+      "systolic_bp": 103,
+      "diastolic_bp": 91,
+      "spo2": 93.5,
+      "resp_rate": 15,
+      "temp": 37,
+      "etco2": 39
+    },
+    "consciousness": "清醒",
+    "airway": {
+      "type": "气管插管",
+      "position": "居中",
+      "secretion": "无",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "潮红",
+      "temperature": "冰凉",
+      "integrity": "完整",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "右上肢",
+        "类型": "留置针",
+        "通畅度": "阻塞",
+        "液体": "生理盐水"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位1",
+        "通畅度": "阻塞",
+        "引流量": 65
+      },
+      {
+        "类型": "盆腔引流",
+        "位置": "部位4",
+        "通畅度": "阻塞",
+        "引流量": 0
+      },
+      {
+        "类型": "切口引流",
+        "位置": "部位5",
+        "通畅度": "通畅",
+        "引流量": 159
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护"
+  ],
+  "complications": [],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:25:37.020Z",
+    "to_pacu_time": "2026-04-13T04:40:37.020Z",
+    "transport_duration_minutes": 15,
+    "transport_personnel": "护士C+护工D",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运顺利，生命体征平稳"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.99,
+    "manual_record_count": 3,
+    "missing_intervals": [],
+    "quality_issues": []
+  }
+}

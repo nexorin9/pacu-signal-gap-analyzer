@@ -1,0 +1,104 @@
+{
+  "patient_id": "P003",
+  "pacu_admission_time": "2026-04-13T05:11:59.914Z",
+  "scenario": "moderate",
+  "admission_assessment": {
+    "pain_score": 1,
+    "critical_values": {
+      "heart_rate": 89,
+      "systolic_bp": 133,
+      "diastolic_bp": 69,
+      "spo2": 95,
+      "resp_rate": 16,
+      "temp": 36.6,
+      "etco2": 47
+    },
+    "consciousness": "清醒",
+    "airway": {
+      "type": "喉罩",
+      "position": "居中",
+      "secretion": "无",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "潮红",
+      "temperature": "温暖",
+      "integrity": "压疮",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "右下肢",
+        "类型": "PICC",
+        "通畅度": "阻塞",
+        "液体": "乳酸钠林格"
+      },
+      {
+        "位置": "右下肢",
+        "类型": "留置针",
+        "通畅度": "阻塞",
+        "液体": "生理盐水"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位2",
+        "通畅度": "阻塞",
+        "引流量": 65
+      },
+      {
+        "类型": "盆腔引流",
+        "位置": "部位2",
+        "通畅度": "阻塞",
+        "引流量": 120
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运过程中发现监护信号中断约5分钟，已记录",
+    "患者入室时SpO2偏低，已给予面罩吸氧"
+  ],
+  "complications": [
+    "术后恶心呕吐风险",
+    "低氧血症"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T05:03:59.914Z",
+    "to_pacu_time": "2026-04-13T05:11:59.914Z",
+    "transport_duration_minutes": 8,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运过程中监护信号曾短暂中断"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.85,
+    "manual_record_count": 8,
+    "missing_intervals": [
+      {
+        "start": 10,
+        "end": 10.7
+      },
+      {
+        "start": 20,
+        "end": 21
+      }
+    ],
+    "quality_issues": [
+      "信号有中断",
+      "部分数值异常"
+    ]
+  }
+}

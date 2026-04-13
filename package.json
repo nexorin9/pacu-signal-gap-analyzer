@@ -1,0 +1,40 @@
+{
+  "name": "pacu-signal-gap-analyzer",
+  "version": "1.0.0",
+  "description": "本系统对接手术室末段监护数据与PACU入室护理记录，检测全身麻醉患者从手术室转运到PACU过程中的信息断点（监护高频趋势线消失、护理记录只保留离散值），用SPC（统计过程控制）量化信息瓶颈严重程度，输出交接改进建议和CLI告警报告与Web可视化看板。",
+  "main": "dist/api/server.js",
+  "bin": {
+    "pacu-cli": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/api/server.js",
+    "dev": "ts-node src/ts/api/server.ts",
+    "cli": "ts-node src/ts/cli/index.ts"
+  },
+  "keywords": [
+    "pacu",
+    "medical",
+    "signal-processing",
+    "spc",
+    "typescript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "@types/ws": "^8.18.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "ws": "^8.20.0"
+  }
+}

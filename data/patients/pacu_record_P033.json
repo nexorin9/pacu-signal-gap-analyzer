@@ -1,0 +1,119 @@
+{
+  "patient_id": "P033",
+  "pacu_admission_time": "2026-04-13T04:40:37.233Z",
+  "scenario": "severe",
+  "admission_assessment": {
+    "pain_score": 1,
+    "critical_values": {
+      "heart_rate": 74,
+      "systolic_bp": 107,
+      "diastolic_bp": 80,
+      "spo2": 96.1,
+      "resp_rate": 20,
+      "temp": 36,
+      "etco2": 47
+    },
+    "consciousness": "朦胧",
+    "airway": {
+      "type": "自主呼吸",
+      "position": "居中",
+      "secretion": "少量",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "黄疸",
+      "temperature": "温暖",
+      "integrity": "完整",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "右下肢",
+        "类型": "PICC",
+        "通畅度": "欠通畅",
+        "液体": "生理盐水"
+      },
+      {
+        "位置": "右上肢",
+        "类型": "留置针",
+        "通畅度": "欠通畅",
+        "液体": "羟乙基淀粉"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位5",
+        "通畅度": "阻塞",
+        "引流量": 151
+      },
+      {
+        "类型": "盆腔引流",
+        "位置": "部位4",
+        "通畅度": "通畅",
+        "引流量": 0
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运延迟约15分钟",
+    "入室时SpO2明显下降，持续低流量吸氧",
+    "监护数据有多处缺失，已在护理记录中标注时间点"
+  ],
+  "complications": [
+    "术后恶心呕吐风险",
+    "低氧血症",
+    "转运相关不良事件"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:20:37.233Z",
+    "to_pacu_time": "2026-04-13T04:40:37.233Z",
+    "transport_duration_minutes": 20,
+    "transport_personnel": "护士C+护工D",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运延迟，监护信号多次中断"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.7,
+    "manual_record_count": 6,
+    "missing_intervals": [
+      {
+        "start": 5,
+        "end": 6
+      },
+      {
+        "start": 12,
+        "end": 13
+      },
+      {
+        "start": 18,
+        "end": 19
+      },
+      {
+        "start": 24,
+        "end": 25
+      },
+      {
+        "start": 27,
+        "end": 28
+      }
+    ],
+    "quality_issues": [
+      "信号多次中断",
+      "数值异常较多",
+      "时间戳不连续"
+    ]
+  }
+}

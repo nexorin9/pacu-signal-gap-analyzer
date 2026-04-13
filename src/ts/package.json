@@ -1,0 +1,18 @@
+{
+  "name": "pacu-signal-gap-analyzer-ts",
+  "version": "1.0.0",
+  "description": "TypeScript portion of PACU Signal Gap Analyzer",
+  "main": "dist/ts/api/server.js",
+  "bin": {
+    "pacu-cli": "dist/ts/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/ts/api/server.js",
+    "dev": "ts-node src/ts/api/server.ts",
+    "cli": "ts-node src/ts/cli/index.ts"
+  },
+  "keywords": ["pacu", "medical", "signal-processing", "spc"],
+  "author": "",
+  "license": "ISC"
+}

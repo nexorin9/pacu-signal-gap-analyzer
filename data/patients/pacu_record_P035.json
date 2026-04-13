@@ -1,0 +1,78 @@
+{
+  "patient_id": "P035",
+  "pacu_admission_time": "2026-04-13T04:40:37.254Z",
+  "scenario": "mild",
+  "admission_assessment": {
+    "pain_score": 6,
+    "critical_values": {
+      "heart_rate": 81,
+      "systolic_bp": 132,
+      "diastolic_bp": 62,
+      "spo2": 97.7,
+      "resp_rate": 13,
+      "temp": 36.1,
+      "etco2": null
+    },
+    "consciousness": "清醒",
+    "airway": {
+      "type": "喉罩",
+      "position": "右偏",
+      "secretion": "少量",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "黄疸",
+      "temperature": "发热",
+      "integrity": "破损",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "左下肢",
+        "类型": "PICC",
+        "通畅度": "阻塞",
+        "液体": "乳酸钠林格"
+      }
+    ],
+    "drains": []
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运过程中有轻微SpO2波动，已自行恢复"
+  ],
+  "complications": [
+    "术后恶心呕吐风险"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:28:37.254Z",
+    "to_pacu_time": "2026-04-13T04:40:37.254Z",
+    "transport_duration_minutes": 12,
+    "transport_personnel": "护士A+医生B",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运过程平稳，有轻微颠簸"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.95,
+    "manual_record_count": 6,
+    "missing_intervals": [
+      {
+        "start": 15,
+        "end": 15.5
+      }
+    ],
+    "quality_issues": [
+      "信号有轻微噪声"
+    ]
+  }
+}

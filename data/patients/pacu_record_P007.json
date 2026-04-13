@@ -1,0 +1,124 @@
+{
+  "patient_id": "P007",
+  "pacu_admission_time": "2026-04-13T04:40:36.981Z",
+  "scenario": "extreme",
+  "admission_assessment": {
+    "pain_score": 3,
+    "critical_values": {
+      "heart_rate": 83,
+      "systolic_bp": 139,
+      "diastolic_bp": 95,
+      "spo2": 93.9,
+      "resp_rate": 15,
+      "temp": 36.7,
+      "etco2": 35
+    },
+    "consciousness": "浅昏迷",
+    "airway": {
+      "type": "鼻导管",
+      "position": "左偏",
+      "secretion": "大量",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "潮红",
+      "temperature": "发热",
+      "integrity": "完整",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "左上肢",
+        "类型": "PICC",
+        "通畅度": "通畅",
+        "液体": "乳酸钠林格"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位2",
+        "通畅度": "阻塞",
+        "引流量": 9
+      },
+      {
+        "类型": "盆腔引流",
+        "位置": "部位4",
+        "通畅度": "欠通畅",
+        "引流量": 49
+      },
+      {
+        "类型": "切口引流",
+        "位置": "部位1",
+        "通畅度": "阻塞",
+        "引流量": 97
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运过程多次中断",
+    "入室时意识状态较差，持续监测",
+    "监护信号严重缺失，数据完整性存疑"
+  ],
+  "complications": [
+    "术后恶心呕吐风险",
+    "低氧血症",
+    "转运相关不良事件",
+    "数据记录不完整"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:15:36.981Z",
+    "to_pacu_time": "2026-04-13T04:40:36.981Z",
+    "transport_duration_minutes": 25,
+    "transport_personnel": "护士C+护工D",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运严重延迟，监护数据大量缺失"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.5,
+    "manual_record_count": 5,
+    "missing_intervals": [
+      {
+        "start": 3,
+        "end": 5
+      },
+      {
+        "start": 8,
+        "end": 10
+      },
+      {
+        "start": 12,
+        "end": 14
+      },
+      {
+        "start": 16,
+        "end": 18
+      },
+      {
+        "start": 20,
+        "end": 22
+      },
+      {
+        "start": 24,
+        "end": 26
+      }
+    ],
+    "quality_issues": [
+      "信号严重缺失",
+      "数据完整性差",
+      "无法追溯"
+    ]
+  }
+}

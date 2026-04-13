@@ -1,0 +1,105 @@
+{
+  "patient_id": "P031",
+  "pacu_admission_time": "2026-04-13T04:40:37.215Z",
+  "scenario": "normal",
+  "admission_assessment": {
+    "pain_score": 4,
+    "critical_values": {
+      "heart_rate": 79,
+      "systolic_bp": 122,
+      "diastolic_bp": 85,
+      "spo2": 97.4,
+      "resp_rate": 20,
+      "temp": 37,
+      "etco2": null
+    },
+    "consciousness": "嗜睡",
+    "airway": {
+      "type": "喉罩",
+      "position": "居中",
+      "secretion": "大量",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "发绀",
+      "temperature": "发热",
+      "integrity": "破损",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "左下肢",
+        "类型": "中心静脉",
+        "通畅度": "通畅",
+        "液体": "乳酸钠林格"
+      },
+      {
+        "位置": "左下肢",
+        "类型": "PICC",
+        "通畅度": "通畅",
+        "液体": "乳酸钠林格"
+      },
+      {
+        "位置": "左下肢",
+        "类型": "中心静脉",
+        "通畅度": "阻塞",
+        "液体": "乳酸钠林格"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位5",
+        "通畅度": "通畅",
+        "引流量": 178
+      },
+      {
+        "类型": "盆腔引流",
+        "位置": "部位1",
+        "通畅度": "通畅",
+        "引流量": 0
+      },
+      {
+        "类型": "切口引流",
+        "位置": "部位1",
+        "通畅度": "通畅",
+        "引流量": 112
+      },
+      {
+        "类型": "导尿",
+        "位置": "部位3",
+        "通畅度": "通畅",
+        "引流量": 113
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护"
+  ],
+  "complications": [],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:25:37.215Z",
+    "to_pacu_time": "2026-04-13T04:40:37.215Z",
+    "transport_duration_minutes": 15,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运顺利，生命体征平稳"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.99,
+    "manual_record_count": 5,
+    "missing_intervals": [],
+    "quality_issues": []
+  }
+}

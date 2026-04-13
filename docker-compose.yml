@@ -1,0 +1,47 @@
+# PACU Signal Gap Analyzer - Docker Compose Configuration
+
+services:
+  # PACU Signal Gap Analyzer API and Analysis Engine
+  pacu-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pacu-signal-gap-analyzer
+    ports:
+      - "${PORT:-3000}:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - API_HOST=0.0.0.0
+      - DATA_DIR=/app/data
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+    volumes:
+      # Mount local data directory for persistent analysis results
+      - ./data:/app/data
+      # Mount output directory for reports
+      - ./data/output:/app/data/output
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    restart: unless-stopped
+    networks:
+      - pacu-network
+
+  # Optional: Reverse proxy for production (nginx)
+  # nginx:
+  #   image: nginx:alpine
+  #   ports:
+  #     - "80:80"
+  #   volumes:
+  #     - ./nginx.conf:/etc/nginx/nginx.conf:ro
+  #   depends_on:
+  #     - pacu-api
+  #   networks:
+  #     - pacu-network
+
+networks:
+  pacu-network:
+    driver: bridge

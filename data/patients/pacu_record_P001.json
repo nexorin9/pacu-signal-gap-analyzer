@@ -1,0 +1,75 @@
+{
+  "patient_id": "P001",
+  "pacu_admission_time": "2026-04-13T05:11:59.891Z",
+  "scenario": "normal",
+  "admission_assessment": {
+    "pain_score": 4,
+    "critical_values": {
+      "heart_rate": 85,
+      "systolic_bp": 143,
+      "diastolic_bp": 86,
+      "spo2": 98.6,
+      "resp_rate": 13,
+      "temp": 36.4,
+      "etco2": null
+    },
+    "consciousness": "清醒",
+    "airway": {
+      "type": "面罩",
+      "position": "居中",
+      "secretion": "无",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "正常",
+      "temperature": "发热",
+      "integrity": "破损",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "右上肢",
+        "类型": "留置针",
+        "通畅度": "欠通畅",
+        "液体": "葡萄糖"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位1",
+        "通畅度": "通畅",
+        "引流量": 0
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护"
+  ],
+  "complications": [],
+  "transport_info": {
+    "from_or_time": "2026-04-13T05:05:59.891Z",
+    "to_pacu_time": "2026-04-13T05:11:59.891Z",
+    "transport_duration_minutes": 6,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运顺利，生命体征平稳"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.99,
+    "manual_record_count": 4,
+    "missing_intervals": [],
+    "quality_issues": []
+  }
+}

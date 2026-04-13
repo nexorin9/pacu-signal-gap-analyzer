@@ -1,0 +1,78 @@
+{
+  "patient_id": "P015",
+  "pacu_admission_time": "2026-04-13T04:40:37.062Z",
+  "scenario": "mild",
+  "admission_assessment": {
+    "pain_score": 1,
+    "critical_values": {
+      "heart_rate": 83,
+      "systolic_bp": 133,
+      "diastolic_bp": 64,
+      "spo2": 97.9,
+      "resp_rate": 17,
+      "temp": 37.2,
+      "etco2": 33
+    },
+    "consciousness": "深昏迷",
+    "airway": {
+      "type": "自主呼吸",
+      "position": "右偏",
+      "secretion": "无",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "正常",
+      "temperature": "冰凉",
+      "integrity": "破损",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "右上肢",
+        "类型": "中心静脉",
+        "通畅度": "欠通畅",
+        "液体": "生理盐水"
+      }
+    ],
+    "drains": []
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运过程中有轻微SpO2波动，已自行恢复"
+  ],
+  "complications": [
+    "术后恶心呕吐风险"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:33:37.062Z",
+    "to_pacu_time": "2026-04-13T04:40:37.062Z",
+    "transport_duration_minutes": 7,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运过程平稳，有轻微颠簸"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.95,
+    "manual_record_count": 6,
+    "missing_intervals": [
+      {
+        "start": 15,
+        "end": 15.5
+      }
+    ],
+    "quality_issues": [
+      "信号有轻微噪声"
+    ]
+  }
+}

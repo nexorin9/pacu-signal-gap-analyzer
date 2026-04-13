@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PACU 床头监护断点检测看板</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="dashboard">
+    <!-- 顶部标题栏 -->
+    <header class="header">
+      <div class="header-left">
+        <h1 class="title">PACU 床头监护断点检测与信息瓶颈量化系统</h1>
+        <span class="subtitle" id="current-time"></span>
+      </div>
+      <div class="header-right">
+        <span class="status-indicator" id="connection-status">
+          <span class="dot"></span>
+          <span class="text">连接中...</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- 主内容区 -->
+    <div class="main-content">
+      <!-- 左侧患者列表 -->
+      <aside class="sidebar">
+        <div class="panel">
+          <div class="panel-header">
+            <h2>患者列表</h2>
+            <button class="btn-refresh" id="btn-refresh-patients" title="刷新">⟳</button>
+          </div>
+          <div class="patient-list" id="patient-list">
+            <div class="loading">加载中...</div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- 中间主面板 -->
+      <main class="center-panel">
+        <!-- 患者信息卡片 -->
+        <div class="patient-info panel" id="patient-info" style="display: none;">
+          <div class="patient-header">
+            <span class="patient-id" id="info-patient-id">--</span>
+            <span class="patient-scenario badge" id="info-scenario">--</span>
+            <span class="gap-score" id="info-gap-score">--</span>
+          </div>
+          <div class="patient-stats">
+            <div class="stat">
+              <span class="stat-label">断点数</span>
+              <span class="stat-value" id="info-gap-count">--</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">SPC告警</span>
+              <span class="stat-value" id="info-alert-count">--</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">严重程度</span>
+              <span class="stat-value" id="info-severity">--</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 监护信号图 -->
+        <div class="panel chart-panel">
+          <div class="panel-header">
+            <h2>监护信号趋势</h2>
+            <div class="vital-selector" id="vital-selector">
+              <button class="vital-btn active" data-vital="heart_rate">心率</button>
+              <button class="vital-btn" data-vital="systolic_bp">收缩压</button>
+              <button class="vital-btn" data-vital="diastolic_bp">舒张压</button>
+              <button class="vital-btn" data-vital="spo2">SpO₂</button>
+              <button class="vital-btn" data-vital="etco2">EtCO₂</button>
+            </div>
+          </div>
+          <div class="chart-container">
+            <canvas id="signal-chart"></canvas>
+            <div class="chart-empty" id="signal-chart-empty" style="display:none;">请选择患者查看监护信号</div>
+          </div>
+        </div>
+
+        <!-- SPC控制图 -->
+        <div class="panel chart-panel">
+          <div class="panel-header">
+            <h2>EWMA 控制图</h2>
+            <span class="chart-hint" id="spc-hint">选择患者后显示</span>
+          </div>
+          <div class="chart-container">
+            <canvas id="spc-chart"></canvas>
+            <div class="chart-empty" id="spc-chart-empty" style="display:none;">暂无SPC数据</div>
+          </div>
+        </div>
+
+        <!-- 断点时间线 -->
+        <div class="panel">
+          <div class="panel-header">
+            <h2>断点时间线</h2>
+          </div>
+          <div class="gap-timeline" id="gap-timeline">
+            <div class="timeline-empty">无断点记录</div>
+          </div>
+        </div>
+      </main>
+
+      <!-- 右侧告警面板 -->
+      <aside class="sidebar-right">
+        <div class="panel alert-panel">
+          <div class="panel-header">
+            <h2>SPC 告警</h2>
+            <span class="alert-count" id="total-alert-count">0</span>
+          </div>
+          <div class="alert-list" id="alert-list">
+            <div class="loading">加载中...</div>
+          </div>
+        </div>
+
+        <!-- 整改建议 -->
+        <div class="panel recommendations-panel">
+          <div class="panel-header">
+            <h2>整改建议</h2>
+          </div>
+          <div class="recommendations" id="recommendations">
+            <div class="recommendations-empty">暂无建议</div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- 外部脚本（按依赖顺序） -->
+  <script src="constants.js"></script>
+  <script src="patient_list.js"></script>
+  <script src="signal_chart.js"></script>
+  <script src="spc_chart.js"></script>
+  <script src="gap_timeline.js"></script>
+  <script src="alert_panel.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

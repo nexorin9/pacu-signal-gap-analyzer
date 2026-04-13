@@ -1,0 +1,100 @@
+{
+  "patient_id": "P036",
+  "pacu_admission_time": "2026-04-13T04:40:37.264Z",
+  "scenario": "severe",
+  "admission_assessment": {
+    "pain_score": 3,
+    "critical_values": {
+      "heart_rate": 89,
+      "systolic_bp": 104,
+      "diastolic_bp": 74,
+      "spo2": 96.2,
+      "resp_rate": 21,
+      "temp": 36.8,
+      "etco2": 32
+    },
+    "consciousness": "清醒",
+    "airway": {
+      "type": "自主呼吸",
+      "position": "右偏",
+      "secretion": "无",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "苍白",
+      "temperature": "温暖",
+      "integrity": "完整",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "左上肢",
+        "类型": "中心静脉",
+        "通畅度": "阻塞",
+        "液体": "葡萄糖"
+      }
+    ],
+    "drains": []
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护",
+    "转运延迟约15分钟",
+    "入室时SpO2明显下降，持续低流量吸氧",
+    "监护数据有多处缺失，已在护理记录中标注时间点"
+  ],
+  "complications": [
+    "术后恶心呕吐风险",
+    "低氧血症",
+    "转运相关不良事件"
+  ],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:37:37.264Z",
+    "to_pacu_time": "2026-04-13T04:40:37.264Z",
+    "transport_duration_minutes": 3,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运延迟，监护信号多次中断"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.7,
+    "manual_record_count": 6,
+    "missing_intervals": [
+      {
+        "start": 5,
+        "end": 6
+      },
+      {
+        "start": 12,
+        "end": 13
+      },
+      {
+        "start": 18,
+        "end": 19
+      },
+      {
+        "start": 24,
+        "end": 25
+      },
+      {
+        "start": 27,
+        "end": 28
+      }
+    ],
+    "quality_issues": [
+      "信号多次中断",
+      "数值异常较多",
+      "时间戳不连续"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "patient_id": "P012",
+  "pacu_admission_time": "2026-04-13T04:40:37.033Z",
+  "scenario": "normal",
+  "admission_assessment": {
+    "pain_score": 1,
+    "critical_values": {
+      "heart_rate": 68,
+      "systolic_bp": 123,
+      "diastolic_bp": 90,
+      "spo2": 98.8,
+      "resp_rate": 16,
+      "temp": 36.5,
+      "etco2": 43
+    },
+    "consciousness": "嗜睡",
+    "airway": {
+      "type": "气管插管",
+      "position": "右偏",
+      "secretion": "无",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "潮红",
+      "temperature": "冰凉",
+      "integrity": "完整",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "右下肢",
+        "类型": "中心静脉",
+        "通畅度": "阻塞",
+        "液体": "羟乙基淀粉"
+      },
+      {
+        "位置": "左上肢",
+        "类型": "留置针",
+        "通畅度": "欠通畅",
+        "液体": "生理盐水"
+      }
+    ],
+    "drains": [
+      {
+        "类型": "腹腔引流",
+        "位置": "部位5",
+        "通畅度": "欠通畅",
+        "引流量": 0
+      },
+      {
+        "类型": "盆腔引流",
+        "位置": "部位2",
+        "通畅度": "欠通畅",
+        "引流量": 104
+      },
+      {
+        "类型": "切口引流",
+        "位置": "部位2",
+        "通畅度": "阻塞",
+        "引流量": 9
+      }
+    ]
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护"
+  ],
+  "complications": [],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:23:37.033Z",
+    "to_pacu_time": "2026-04-13T04:40:37.033Z",
+    "transport_duration_minutes": 17,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运顺利，生命体征平稳"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.99,
+    "manual_record_count": 6,
+    "missing_intervals": [],
+    "quality_issues": []
+  }
+}

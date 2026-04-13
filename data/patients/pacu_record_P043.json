@@ -1,0 +1,68 @@
+{
+  "patient_id": "P043",
+  "pacu_admission_time": "2026-04-13T04:40:37.333Z",
+  "scenario": "normal",
+  "admission_assessment": {
+    "pain_score": 3,
+    "critical_values": {
+      "heart_rate": 69,
+      "systolic_bp": 115,
+      "diastolic_bp": 76,
+      "spo2": 94.2,
+      "resp_rate": 18,
+      "temp": 36.7,
+      "etco2": 37
+    },
+    "consciousness": "嗜睡",
+    "airway": {
+      "type": "面罩",
+      "position": "左偏",
+      "secretion": "大量",
+      "异常描述": ""
+    },
+    "skin": {
+      "color": "苍白",
+      "temperature": "温暖",
+      "integrity": "完整",
+      "异常描述": ""
+    },
+    "iv_access": [
+      {
+        "位置": "左上肢",
+        "类型": "留置针",
+        "通畅度": "通畅",
+        "液体": "葡萄糖"
+      }
+    ],
+    "drains": []
+  },
+  "nursing_notes": [
+    "患者神志清醒，配合良好",
+    "生命体征平稳",
+    "术后镇痛效果满意",
+    "引流管通畅",
+    "皮肤完整无压疮",
+    "静脉通路通畅",
+    "遵医嘱给予抗感染治疗",
+    "持续心电监护"
+  ],
+  "complications": [],
+  "transport_info": {
+    "from_or_time": "2026-04-13T04:24:37.333Z",
+    "to_pacu_time": "2026-04-13T04:40:37.333Z",
+    "transport_duration_minutes": 16,
+    "transport_personnel": "护士E+医生F",
+    "transport_equipment": [
+      "监护仪",
+      "氧气枕",
+      "输液泵"
+    ],
+    "transport_notes": "转运顺利，生命体征平稳"
+  },
+  "data_quality": {
+    "or_signal_completeness": 0.99,
+    "manual_record_count": 4,
+    "missing_intervals": [],
+    "quality_issues": []
+  }
+}
